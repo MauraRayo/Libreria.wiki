@@ -1,6 +1,6 @@
 **Librería Wiki**
 
- Wiki de la librería. Aquí encontrarás información sobre nuestros libros, categorías y autores.
+ Wiki de la librería. Aquí encontrarás información sobre nuestros libros, categorías, autores y contacto.
 
 ***
 ## Cabecera 
